@@ -1,0 +1,7 @@
+public/
+static/processed_images/
+_to_delete/
+.vscode/
+.qodo/
+.DS_Store
+drafts/

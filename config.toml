@@ -1,0 +1,35 @@
+# The URL the site will be built for. The GitHub Pages workflow overrides this
+# with the real address at build time.
+base_url = "https://robertream.github.io/blog"
+theme = "simple-dev-blog"
+title = "Robert Ream"
+description = "Engineering, Rust, and building reliable software with AI."
+taxonomies = [ { name = "tags" } ]
+compile_sass = true
+build_search_index = true
+generate_feeds = true
+
+[markdown]
+highlight_code = true
+
+[extra]
+author = "Robert Ream"
+nav = [
+  { name = "About", path = "about/" },
+  { name = "Blog", path = "blog/" },
+]
+latest_text = "Latest post:"
+icon = "icon.png"
+profile_small = "icon.png"
+profile_large = "icon.png"
+accent = "#05a081"
+accent_light = "#82d0c0"
+footer_about = """
+Robert Ream is an engineering leader based in Seattle. You can find his code on [GitHub](https://github.com/robertream).
+"""
+footer_page = """
+© 2026 Robert Ream
+"""
+not_found_message = """
+This page does not exist.
+"""
